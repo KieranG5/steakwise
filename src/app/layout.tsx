@@ -9,8 +9,8 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "StreakWise",
-  description: "Daily habits, routines, and AI coaching.",
+  title: "Tasks Tracker",
+  description: "Daily tasks, routines, and progress tracking.",
 };
 
 export const viewport: Viewport = {

@@ -62,7 +62,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
             <IconFlame className="h-5 w-5" />
           </div>
           <div>
-            <p className="text-[17px] font-semibold text-text-primary">StreakWise</p>
+            <p className="text-[17px] font-semibold text-text-primary">Tasks Tracker</p>
             <p className="text-[11px] text-text-tertiary">Your habits, saved to your account</p>
           </div>
         </div>

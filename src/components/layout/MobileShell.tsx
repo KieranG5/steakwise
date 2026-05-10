@@ -34,7 +34,7 @@ export function MobileShell({ children }: { children: React.ReactNode }) {
           <div className="flex items-center gap-2">
             <span className="inline-flex items-center gap-1">
               <IconFlame className="h-3.5 w-3.5 text-streakwise-gold-400" />
-              StreakWise
+              Tasks Tracker
             </span>
             <AccountStatus />
           </div>

@@ -1,4 +1,4 @@
-# StreakWise
+# Tasks Tracker
 
 Local-first habit tracker prototype built with Next.js, Tailwind, Zustand, Recharts, and Supabase auth/cloud sync.
 
