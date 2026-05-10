@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f6fb;
+  --foreground: #201f2d;
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f3f8;
+  --border-secondary: #d9d6e7;
+  --border-tertiary: #ebe9f2;
+  --text-primary: #201f2d;
+  --text-secondary: #6d6880;
+  --text-tertiary: #9a94ad;
+  --primary: #534ab7;
+  --primary-light: #eeedfe;
+  --primary-mid: #7f77dd;
+  --primary-dark: #3c3489;
+  --green-light: #e1f5ee;
+  --green: #1d9e75;
+  --green-dark: #0f6e56;
+  --gold-light: #faeeda;
+  --gold: #ef9f27;
+  --gold-mid: #fac775;
+  --gold-dark: #633806;
+  --red: #d85a30;
+  --red-dark: #993c1d;
+  --blue: #185fa5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-border-secondary: var(--border-secondary);
+  --color-border-tertiary: var(--border-tertiary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-streakwise-purple-50: #eeedfe;
+  --color-streakwise-purple-100: #cecbf6;
+  --color-streakwise-purple-200: #afa9ec;
+  --color-streakwise-purple-400: #7f77dd;
+  --color-streakwise-purple-500: #534ab7;
+  --color-streakwise-purple-700: #3c3489;
+  --color-streakwise-green-50: #e1f5ee;
+  --color-streakwise-green-300: #5dcaa5;
+  --color-streakwise-green-500: #1d9e75;
+  --color-streakwise-green-700: #0f6e56;
+  --color-streakwise-green-900: #085041;
+  --color-streakwise-gold-50: #faeeda;
+  --color-streakwise-gold-200: #fac775;
+  --color-streakwise-gold-400: #ef9f27;
+  --color-streakwise-gold-600: #ba7517;
+  --color-streakwise-gold-800: #854f0b;
+  --color-streakwise-gold-900: #633806;
+  --color-streakwise-red-50: #faece7;
+  --color-streakwise-red-100: #f5c4b3;
+  --color-streakwise-red-300: #f0997b;
+  --color-streakwise-red-500: #d85a30;
+  --color-streakwise-red-700: #993c1d;
+  --color-streakwise-red-900: #712b13;
+  --color-streakwise-blue-600: #185fa5;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
